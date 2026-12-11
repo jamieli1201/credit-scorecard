@@ -1,0 +1,53 @@
+{
+  "rows": 1000,
+  "train": 700,
+  "test": 300,
+  "bad_rate": 0.3,
+  "variables_in_model": [
+    "checking_account",
+    "duration_months",
+    "credit_history",
+    "savings",
+    "employment_length",
+    "purpose",
+    "credit_amount",
+    "other_installment_plans",
+    "housing",
+    "installment_rate"
+  ],
+  "dropped_in_fit": [
+    [
+      "property",
+      "p = 0.72"
+    ]
+  ],
+  "excluded_on_purpose": [
+    "personal_status_sex",
+    "age",
+    "foreign_worker"
+  ],
+  "auc_train": 0.822,
+  "auc_test": 0.79,
+  "auc_test_95ci": [
+    0.733,
+    0.846
+  ],
+  "gini_test": 0.581,
+  "ks_train": 0.516,
+  "ks_test": 0.51,
+  "ks_test_at_score": 511.0,
+  "psi_train_vs_test": 0.0292,
+  "benchmark_auc_test": {
+    "logistic_one_hot": 0.794,
+    "gradient_boosting": 0.79
+  },
+  "score_range": [
+    400,
+    646
+  ],
+  "scaling": {
+    "base_score": 600,
+    "base_odds": 50,
+    "pdo": 20
+  }
+}

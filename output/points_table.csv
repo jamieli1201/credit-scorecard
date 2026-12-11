@@ -1,0 +1,43 @@
+variable,bin,n,bad_rate,woe,points,label
+checking_account,no checking account,276,0.1159,1.1761,78,Checking account balance
+checking_account,... >= 200 DM / salary assignments for at least 1 year,44,0.2727,0.1136,54,Checking account balance
+checking_account,0 <= ... < 200 DM,188,0.3936,-0.4121,42,Checking account balance
+checking_account,... < 0 DM,192,0.4792,-0.7589,34,Checking account balance
+duration_months,< 8.5,66,0.0909,1.3903,84,Loan length (months)
+duration_months,8.5 to < 16.5,243,0.2387,0.3135,59,Loan length (months)
+duration_months,16.5 to < 34.5,272,0.3382,-0.1720,47,Loan length (months)
+duration_months,34.5 to < 47.5,76,0.4079,-0.4728,40,Loan length (months)
+duration_months,>= 47.5,43,0.5349,-0.9771,28,Loan length (months)
+credit_history,critical account/ other credits existing (not at this bank),205,0.1756,0.6936,64,Credit history
+credit_history,existing credits paid back duly till now,362,0.3177,-0.0798,50,Credit history
+credit_history,delay in paying off in the past,67,0.3284,-0.1377,49,Credit history
+credit_history,all credits at this bank paid back duly / no credits taken/ all credits paid back duly,66,0.5606,-1.0818,31,Credit history
+savings,... >= 1000 DM,37,0.1351,0.9359,76,Savings
+savings,unknown/ no savings account,124,0.1532,0.8477,74,Savings
+savings,500 <= ... < 1000 DM,41,0.1707,0.6855,70,Savings
+savings,100 <= ... < 500 DM,81,0.3210,-0.1013,48,Savings
+savings,... < 100 DM,417,0.3669,-0.2964,43,Savings
+employment_length,4 <= ... < 7 years,113,0.2035,0.5078,64,Time in current job
+employment_length,... >= 7 years,184,0.2609,0.1942,56,Time in current job
+employment_length,1 <= ... < 4 years,246,0.2846,0.0772,53,Time in current job
+employment_length,... < 1 year,120,0.4333,-0.5745,37,Time in current job
+employment_length,unemployed,37,0.4595,-0.6823,34,Time in current job
+purpose,car (used) / retraining,81,0.1975,0.5395,67,Loan purpose
+purpose,radio/television,186,0.2258,0.3846,62,Loan purpose
+purpose,domestic appliances / furniture/equipment,136,0.3235,-0.1075,48,Loan purpose
+purpose,others / car (new),177,0.3390,-0.1754,46,Loan purpose
+purpose,business / repairs,85,0.3529,-0.2406,44,Loan purpose
+purpose,education,35,0.5143,-0.8948,25,Loan purpose
+credit_amount,< 3913.5,519,0.2601,0.1997,55,Loan amount
+credit_amount,3913.5 to < 7760.5,130,0.3692,-0.3120,45,Loan amount
+credit_amount,>= 7760.5,51,0.5294,-0.9587,32,Loan amount
+other_installment_plans,none,563,0.2647,0.1765,55,Other installment plans
+other_installment_plans,stores,38,0.3684,-0.3187,44,Other installment plans
+other_installment_plans,bank,99,0.4747,-0.7432,34,Other installment plans
+housing,own,502,0.2570,0.2160,55,Housing
+housing,for free,75,0.4133,-0.4977,42,Housing
+housing,rent,123,0.4065,-0.4679,42,Housing
+installment_rate,< 1.5,99,0.2424,0.2836,66,Installment as % of income
+installment_rate,1.5 to < 2.5,167,0.2575,0.2097,63,Installment as % of income
+installment_rate,2.5 to < 3.5,112,0.3214,-0.1019,46,Installment as % of income
+installment_rate,>= 3.5,322,0.3323,-0.1464,43,Installment as % of income

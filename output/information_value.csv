@@ -1,0 +1,18 @@
+variable,iv,label
+checking_account,0.6300,Checking account balance
+duration_months,0.2657,Loan length (months)
+credit_history,0.2513,Credit history
+savings,0.2213,Savings
+property,0.1386,Most valuable property
+employment_length,0.1385,Time in current job
+purpose,0.1295,Loan purpose
+credit_amount,0.1243,Loan amount
+other_installment_plans,0.1176,Other installment plans
+housing,0.1027,Housing
+installment_rate,0.0326,Installment as % of income
+job,0.0157,Job type
+telephone,0.0029,Registered telephone
+credits_at_bank,0.0021,Existing credits at this bank
+years_at_residence,0.0014,Years at current address
+dependents,0.0002,Number of dependents
+guarantors,0.0000,Co-applicant or guarantor

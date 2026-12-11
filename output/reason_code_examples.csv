@@ -1,0 +1,4 @@
+id,score,bad,reasons,details
+12,424,1,"['Loan length (months)', 'Checking account balance', 'Savings']","['Loan length (months): >= 47.5', 'Checking account balance: ... < 0 DM', 'Savings: ... < 100 DM']"
+523,425,1,"['Loan length (months)', 'Checking account balance', 'Savings']","['Loan length (months): >= 47.5', 'Checking account balance: ... < 0 DM', 'Savings: ... < 100 DM']"
+603,426,1,"['Loan purpose', 'Loan length (months)', 'Checking account balance']","['Loan purpose: education', 'Loan length (months): 16.5 to < 34.5', 'Checking account balance: 0 <= ... < 200 DM']"
