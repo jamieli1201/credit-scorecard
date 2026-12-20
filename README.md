@@ -1,6 +1,6 @@
 # Building a Credit Scorecard from Scratch
 
-A Python and SQL build of the kind of points-based scorecard lenders use to approve or decline credit. It goes through each step on 1,000 real loans: binning, weight of evidence, information value, a logistic regression, scaling to points, validation, cutoff strategy, and the reason codes a declined applicant would see.
+Lenders use points-based scorecards to approve or decline credit. I wanted to understand every step, so I built one from scratch in Python and SQL on 1,000 real loans: binning, weight of evidence, information value, a logistic regression, scaling to points, validation, cutoff strategy, and the reason codes a declined applicant would see.
 
 **Data:** the German Credit data (Statlog, UCI Machine Learning Repository, CC BY 4.0), `german_credit.csv` is the copy bundled with the `scorecardpy` package (MIT). 1,000 loans from a German bank, 30% labeled bad.
 **Tools:** Python (pandas, statsmodels, scikit-learn, matplotlib), SQL in DuckDB.
